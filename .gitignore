@@ -1,0 +1,12 @@
+# Ignorar bases de dados
+*.csv
+*.CSV
+*.zip
+*.rar
+
+# Ignorar pastas virtuais do Python (caso use)
+.venv/
+__pycache__/
+
+# Ignorar pastas ocultas do Jupyter
+.ipynb_checkpoints/
