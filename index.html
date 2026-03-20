@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="aprecenso_files/libs/clipboard/clipboard.min.js"></script>
+<script src="aprecenso_files/libs/quarto-html/tabby.min.js"></script>
+<script src="aprecenso_files/libs/quarto-html/popper.min.js"></script>
+<script src="aprecenso_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="aprecenso_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="aprecenso_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="aprecenso_files/libs/quarto-html/quarto-syntax-highlighting-fbc9fa5c4eb84233a847a9c3a07af88a.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.10">
+
+  <meta name="author" content="Sergio Cava / Engenharia de Materiais / UFPel">
+  <title>Qual é o nosso lugar no universo?</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="aprecenso_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="aprecenso_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="aprecenso_files/libs/revealjs/dist/theme/quarto-0fde88a82f0356838740f155f1088782.css">
+  <link href="aprecenso_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="aprecenso_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="aprecenso_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="aprecenso_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Qual é o nosso lugar no universo?</h1>
+  <p class="subtitle">Uma jornada de dados pelo Ensino Superior Brasileiro (2009-2024)</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Sergio Cava / Engenharia de Materiais / UFPel 
+</div>
+</div>
+</div>
+
+</section>
+<section>
+<section id="parte-1-o-universo-em-expansão" class="title-slide slide level1 center">
+<h1>Parte 1: O Universo em Expansão</h1>
+<blockquote>
+<p>“Para entender nossa insignificância ou relevância, precisamos primeiro medir o todo.”</p>
+</blockquote>
+</section>
+<section id="a-evolução-geral-do-ensino-superior" class="slide level2" style="font-size: 70%;">
+<h2>A Evolução Geral do Ensino Superior</h2>
+<p>O Ensino Superior vinha crescendo de forma constante. Apesar do choque em 2020, o sistema como um todo segue em expansão histórica, ultrapassando a barreira dos 10 milhões de alunos.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-2-output-1.png" class="r-stretch"></section>
+<section id="o-grande-cisma-público-vs.-privado" class="slide level2">
+<h2>O Grande Cisma: Público vs.&nbsp;Privado</h2>
+<p>Enquanto o ensino público estagnou em um platô na última década, o setor privado tornou-se o motor quase exclusivo do crescimento numérico no Brasil.</p>
+</section>
+<section id="a-morte-da-sala-de-aula-ensino-presencial" class="slide level2" style="font-size: 70%;">
+<h2>A Morte da Sala de Aula? (Ensino Presencial)</h2>
+<p>O ensino presencial atingiu seu ápice histórico por volta de 2014 e 2015. Desde então, as matrículas físicas vêm encolhendo ano após ano.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-3-output-1.png" class="r-stretch"></section>
+<section id="a-explosão-digital-ead" class="slide level2" style="font-size: 70%;">
+<h2>A Explosão Digital (EAD)</h2>
+<p>O Ensino a Distância é o nosso “Big Bang” atual: uma curva exponencial impressionante que engoliu o mercado e já dita as regras da educação superior no país.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-4-output-1.png" class="r-stretch"></section></section>
+<section>
+<section id="parte-2-o-brasil-no-espelho-global" class="title-slide slide level1 center">
+<h1>Parte 2: O Brasil no Espelho Global</h1>
+<blockquote>
+<p>“Apenas quando olhamos para o mundo, entendemos as nossas anomalias.”</p>
+</blockquote>
+</section>
+<section id="a-ilusão-da-saturação-jovens-com-diploma" class="slide level2">
+<h2>A Ilusão da Saturação (Jovens com Diploma)</h2>
+<p>Temos mais de 10 milhões de alunos, mas ainda somos um país de baixa escolaridade superior. Enquanto a média da OCDE é de <strong>47%</strong> dos jovens (25-34 anos) com diploma, o Brasil amarga a faixa dos <strong>23%</strong>. Não formamos gente demais; nossa economia é que absorve de menos.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-5-output-1.png" class="r-stretch"></section>
+<section id="a-grande-anomalia-quem-paga-a-conta" class="slide level2">
+<h2>A Grande Anomalia: Quem paga a conta?</h2>
+<p>No mundo desenvolvido, o ensino superior é um projeto de Estado (Público). No Brasil, a expansão foi terceirizada. Temos a proporção invertida do resto do mundo: ~80% Privado e ~20% Público, enquanto a média global é o exato oposto.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-6-output-1.png" class="r-stretch"></section>
+<section id="a-exceção-digital-o-eixo-do-ead" class="slide level2">
+<h2>A Exceção Digital: O Eixo do EAD</h2>
+<p>No mundo desenvolvido, o ensino totalmente a distância (EAD) é majoritariamente focado em pós-graduação e educação continuada para adultos. A graduação tradicional permanece firmemente presencial.</p>
+<p>No Brasil, invertemos a lógica global: o EAD tornou-se a via principal de expansão e acesso à graduação. Hoje, a maioria esmagadora dos novos alunos (ingressantes) no Brasil entra por cursos a distância, um fenômeno praticamente isolado no mundo ocidental.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-7-output-1.png" class="r-stretch"></section>
+<section id="onde-o-mundo-foca-vs.-onde-o-brasil-foca" class="slide level2">
+<h2>Onde o mundo foca vs.&nbsp;Onde o Brasil foca</h2>
+<p>Países de alta renda formam batalhões em STEM (Engenharias, Tecnologia, Ciências). O Brasil, impulsionado pelo EAD barato e matrizes teóricas, concentra suas massas em Administração, Direito e Pedagogia. Formamos poucos engenheiros para o tamanho do nosso PIB.</p>
+<div id="23f06009-c8ef-4b98-a22e-0399d5115e54" class="cell" data-execution_count="12">
+<div class="cell-output cell-output-display">
+<pre><code>&lt;Figure size 1400x700 with 0 Axes&gt;</code></pre>
+</div>
+
+</div>
+<img data-src="aprecenso_files/figure-revealjs/cell-8-output-2.png" class="r-stretch"></section></section>
+<section>
+<section id="parte-3-a-guerra-dos-mundos" class="title-slide slide level1 center">
+<h1>Parte 3: A Guerra dos Mundos</h1>
+<blockquote>
+<p>“Quem são os gigantes que dominam esse novo universo?”</p>
+</blockquote>
+</section>
+<section id="a-corrida-dos-gigantes-top-10-geral" class="slide level2" style="font-size: 70%;">
+<h2>A Corrida dos Gigantes (Top 10 Geral)</h2>
+<p>Instituições privadas com forte atuação em EAD tornaram-se “Mega-Universidades”, superando rapidamente a escala de qualquer campus físico do país.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-9-output-1.png" class="r-stretch"></section>
+<section id="a-resistência-tradicional-top-10-presencial" class="slide level2" style="font-size: 70%;">
+<h2>A Resistência Tradicional (Top 10 Presencial)</h2>
+<p>No mundo físico, as grandes marcas privadas tradicionais e as gigantes estatais (como a USP) ainda mantêm sua relevância e volume de alunos.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-10-output-1.png" class="r-stretch"></section>
+<section id="a-resistência-tradicional-top-4-públicas-rs" class="slide level2" style="font-size: 70%;">
+<h2>A Resistência Tradicional (Top 4 Públicas + RS)</h2>
+<p>A 4 maiores públicas do Brasil, em comparação com as 3 maiores públicas do Rio Grande do Sul</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-11-output-1.png" class="r-stretch"></section></section>
+<section>
+<section id="parte-4-as-carreiras" class="title-slide slide level1 center">
+<h1>Parte 4: As Carreiras</h1>
+<blockquote>
+<p>“O que o Brasil escolhe estudar?”</p>
+</blockquote>
+</section>
+<section id="o-mundo-físico-direito-saúde-e-psicologia" class="slide level2" style="font-size: 70%;">
+<h2>O Mundo Físico: Direito, Saúde e Psicologia</h2>
+<p>No presencial, Direito ainda reina absoluto, Medicina apresenta crescimento constante (imune a crises), e Psicologia é a nova estrela em ascensão. O bloco das Engenharias, contudo, mostra declínio.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-12-output-1.png" class="r-stretch"></section>
+<section id="o-mundo-virtual-pedagogia-e-gestão" class="slide level2" style="font-size: 70%;">
+<h2>O Mundo Virtual: Pedagogia e Gestão</h2>
+<p>O universo digital é amplamente dominado por Licenciaturas (com Pedagogia isolada no topo) e cursos de Gestão/Negócios. As Engenharias começam a buscar seu espaço nesse meio.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-13-output-1.png" class="r-stretch"></section></section>
+<section>
+<section id="parte-5-o-setor-das-engenharias" class="title-slide slide level1 center">
+<h1>Parte 5: O Setor das Engenharias</h1>
+<blockquote>
+<p>“Como a base industrial e tecnológica se comporta na educação?”</p>
+</blockquote>
+</section>
+<section id="a-transformação-híbrida" class="slide level2" style="font-size: 70%;">
+<h2>A Transformação Híbrida</h2>
+<p>A imagem de uma tesoura se fechando: o ensino presencial de engenharia cai vertiginosamente, enquanto a modalidade EAD sobe, mudando a cara da formação tecnológica no Brasil.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-14-output-1.png" class="r-stretch"></section>
+<section id="batalha-interna-engenharias-no-presencial" class="slide level2" style="font-size: 70%;">
+<h2>Batalha Interna: Engenharias no Presencial</h2>
+<p>Civil e Produção sofreram quedas duras no período pós-crise econômica. Computação e Software resistem e crescem. Engenharia de Materiais se mantém como um nicho especializado de elite.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-15-output-1.png" class="r-stretch"></section>
+<section id="batalha-interna-engenharias-no-ead" class="slide level2" style="font-size: 70%;">
+<h2>Batalha Interna: Engenharias no EAD</h2>
+<p>As Engenharias Civil e de Produção encontraram sobrevida e escala no ambiente digital. Já a Engenharia de Materiais, por sua natureza laboratorial intensa, é praticamente inexistente neste formato.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-16-output-1.png" class="r-stretch"></section></section>
+<section>
+<section id="parte-6-o-nosso-planeta-engenharia-de-materiais" class="title-slide slide level1 center">
+<h1>Parte 6: O Nosso Planeta (Engenharia de Materiais)</h1>
+<blockquote>
+<p>“Um curso de alta complexidade em um mundo de massificação.”</p>
+</blockquote>
+</section>
+<section id="a-curva-da-engenharia-de-materiais" class="slide level2" style="font-size: 70%;">
+<h2>A Curva da Engenharia de Materiais</h2>
+<p>Um olhar isolado sobre o nosso curso revela resiliência. Somos uma formação essencialmente presencial, imune à “virtualização” de baixo custo que atingiu outras áreas.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-17-output-1.png" class="r-stretch"></section>
+<section id="a-distribuição-nacional-do-curso" class="slide level2" style="font-size: 70%;">
+<h2>A Distribuição Nacional do Curso</h2>
+<p>Quem oferta Engenharia de Materiais no Brasil? O curso está concentrado nas regiões de maior densidade industrial (SP, MG, RS) e, ao contrário do país, é sustentado quase que inteiramente pela <strong>Rede Pública</strong>.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-18-output-1.png" class="r-stretch"></section>
+<section id="quem-é-quem-o-ranking-nacional" class="slide level2" style="font-size: 70%;">
+<h2>Quem é Quem? (O Ranking Nacional)</h2>
+<p>A formação na área é dominada por grandes federais e estaduais paulistas. Onde a UFPel se posiciona no cenário nacional de Engenharia de Materiais?</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-19-output-1.png" class="r-stretch"></section></section>
+<section>
+<section id="parte-7-o-microcosmo-a-ufpel" class="title-slide slide level1 center">
+<h1>Parte 7: O Microcosmo (A UFPel)</h1>
+<blockquote>
+<p>“Onde estamos dentro da nossa própria casa?”</p>
+</blockquote>
+</section>
+<section id="os-gigantes-da-ufpel" class="slide level2" style="font-size: 70%;">
+<h2>Os Gigantes da UFPel</h2>
+<p>Quando comparamos a Engenharia de Materiais com os cursos de massa da nossa própria universidade (Direito, Agronomia, Medicina), percebemos a diferença de escala.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-20-output-1.png" class="r-stretch"></section>
+<section id="batalha-interna-engenharias-na-ufpel" class="slide level2" style="font-size: 70%;">
+<h2>Batalha Interna: Engenharias na UFPel</h2>
+<p>Civil e Produção sofreram quedas duras no período pós-crise econômica. Computação e Software resistem e crescem. Engenharia de Materiais se mantém como um nicho especializado de elite.</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-21-output-1.png" class="r-stretch"></section>
+<section id="a-realidade-dos-cursos-menores" class="slide level2" style="font-size: 70%;">
+<h2>A Realidade dos Cursos Menores</h2>
+<p>Para entender nosso verdadeiro tamanho, tiramos Música e Letras da equação e olhamos para os 15 menores cursos presenciais da UFPel. Estamos na “zona de risco” ou mantemos uma base sólida?</p>
+
+<img data-src="aprecenso_files/figure-revealjs/cell-22-output-1.png" class="r-stretch"></section></section>
+<section id="conclusão" class="title-slide slide level1 center">
+<h1>Conclusão</h1>
+<blockquote>
+<p>“Somos pequenos, mas somos sólidos.”</p>
+</blockquote>
+<ul>
+<li><strong>O Diagnóstico:</strong> O ensino superior brasileiro cresce por meio da rede privada e do EAD focado em áreas teóricas e de negócios.</li>
+<li><strong>Resiliência:</strong> Em um mar dominado pela massificação, a Engenharia de Materiais continua sendo uma ilha de ensino presencial, público e altamente técnico.</li>
+<li><strong>Exclusividade:</strong> Pertencemos a um seleto grupo que não se curvou à banalização da formação.</li>
+<li><strong>Oportunidade de Mercado:</strong> O mercado está inundado de generalistas formados a distância. Os dados comprovam: a formação sólida, laboratorial e focada em <em>Hard Sciences</em> é cada vez mais rara e, portanto, <strong>muito mais valiosa</strong>.</li>
+</ul>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="aprecenso_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="aprecenso_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="aprecenso_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="aprecenso_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'slide',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
